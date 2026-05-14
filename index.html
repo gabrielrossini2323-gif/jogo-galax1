@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador de Galáxias 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Div para mostrar informações na tela (HUD) -->
+    <div id="info">Explorador Espacial<br>Clique em um planeta para pousar. Pressione 'Voltar' para sair da órbita.</div>
+    <button id="btn-voltar" style="display: none;">Voltar para o Espaço</button>
+
+    <!-- Carregando a biblioteca Three.js diretamente da internet -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tween.js/18.6.4/tween.umd.js"></script> <!-- Biblioteca para animações suaves de câmera -->
+    
+    <!-- Nosso código do jogo -->
+    <script src="script.js"></script>
+</body>
+</html>

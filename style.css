@@ -1,0 +1,39 @@
+/* Remove margens e barra de rolagem para o jogo ocupar a tela toda */
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000; /* Fundo preto do espaço */
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo da mensagem de instrução na tela */
+#info {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    pointer-events: none; /* O clique atravessa o texto */
+    font-size: 18px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+/* Estilo do botão de voltar para a nave */
+#btn-voltar {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#btn-voltar:hover {
+    background-color: white;
+    color: black;
+}
